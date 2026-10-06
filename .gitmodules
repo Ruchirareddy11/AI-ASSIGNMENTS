@@ -10,3 +10,6 @@
 [submodule "assignment-4"]
 	path = assignment-4
 	url = https://github.com/Ruchirareddy11/assignment-4.git
+[submodule "Algorithms"]
+	path = Algorithms
+	url = https://github.com/Ruchirareddy11/Algorithms.git
